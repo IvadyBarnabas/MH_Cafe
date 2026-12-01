@@ -1,0 +1,267 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #211426;
+    color: white;
+    font-family: Georgia, serif;
+}
+
+header {
+    background: #a52c76;
+    padding: 15px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 5px;
+    letter-spacing: 3px;
+}
+
+.nap-adatok {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.cel-sav {
+    width: 80%;
+    height: 13px;
+    background: #49243f;
+    margin: 15px auto 0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#celSavBelso {
+    height: 100%;
+    width: 0%;
+    background: #ff91cf;
+    transition: width 0.4s;
+}
+
+.jatek-ter {
+    position: relative;
+    height: 650px;
+    max-width: 1100px;
+    margin: 20px auto;
+    background-image: url("kepek/kavezo.png");
+    background-position: center;
+    background-size: cover;
+    border: 5px solid #a52c76;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.vendeg-hely {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 35px;
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* Beszélgetőablak a bal oldalon */
+
+.beszelgetes {
+    width: 35%;
+    max-width: 350px;
+    align-self: center;
+    margin-bottom: 80px;
+    pointer-events: auto;
+}
+
+#vendegNev {
+    font-size: 30px;
+    font-weight: bold;
+    color: #ff91cf;
+    text-shadow: 2px 2px #32132c;
+    margin-bottom: 15px;
+}
+
+#beszed {
+    background: #fff0fa;
+    color: #35132e;
+    padding: 22px;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.5;
+    box-shadow: 0 5px 15px #0008;
+}
+
+/* Karakter a jobb oldalon */
+
+#karakter {
+    position: absolute;
+    right: 3%;
+    bottom: 110px;
+    width: 48%;
+    max-width: 480px;
+    height: 70%;
+    object-fit: contain;
+    object-position: bottom center;
+    filter: drop-shadow(0 3px 8px #170d1b);
+    display: block;
+    pointer-events: none;
+}
+
+.also-panel {
+    position: absolute;
+    bottom: 15px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 10px;
+    background: #211426dd;
+}
+
+button {
+    background: #e83c91;
+    color: white;
+    border: 2px solid #ffacd8;
+    border-radius: 12px;
+    padding: 13px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff83c2;
+    color: #34132b;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#allapot {
+    font-weight: bold;
+    color: #ffc0e1;
+}
+
+.konyv {
+    position: fixed;
+    z-index: 10;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 650px;
+    max-height: 85vh;
+    overflow-y: auto;
+    background: #f7d8ed;
+    color: #381b36;
+    padding: 20px;
+    border: 7px solid #a52c76;
+    border-radius: 18px;
+    box-shadow: 0 0 0 100vmax #000b;
+}
+
+.konyv-fejlec {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.konyv-fejlec h2 {
+    font-size: 22px;
+}
+
+#bezaras {
+    padding: 8px 13px;
+}
+
+#termekLista {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.termek {
+    background: #51264f;
+    border: 2px solid #d45aab;
+    padding: 15px 8px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.termek strong {
+    display: block;
+    color: #ffb6df;
+    margin-bottom: 5px;
+}
+
+.termek span {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+#napVege {
+    position: fixed;
+    z-index: 20;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 450px;
+    background: #4a2050;
+    border: 4px solid #f36bb5;
+    border-radius: 20px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 0 0 100vmax #000c;
+}
+
+#napVege h2 {
+    color: #ff9bd1;
+}
+
+
+@media (max-width: 600px) {
+
+    .vendeg-hely {
+        padding: 10px;
+    }
+
+    .beszelgetes {
+        width: 42%;
+        margin-bottom: 100px;
+    }
+
+    #vendegNev {
+        font-size: 19px;
+    }
+
+    #beszed {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    #karakter {
+        width: 58%;
+        height: 75%;
+        right: 0;
+        bottom: 120px;
+    }
+
+}

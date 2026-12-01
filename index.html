@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monster High Café</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🦇 THE SCARY SWEET CAFÉ 🦇</h1>
+        <div class="nap-adatok">
+            <span id="nap">1. NAP</span>
+            <span>Napi cél: <span id="cel">100</span> $</span>
+            <span>Bevétel: <span id="bevetel">0</span> $</span>
+            <span>Pénztárca: <span id="penz">100</span> $</span>
+        </div>
+
+        <div class="cel-sav">
+            <div id="celSavBelso"></div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="jatek-ter">
+
+            <div class="vendeg-hely">
+                <div class="beszelgetes">
+                    <h2 id="vendegNev"></h2>
+                    <div id="beszed">
+                        A kávézó hamarosan kinyit...
+                    </div>
+                </div>
+                <img id="karakter" src=""
+                    alt="Vendég" hidden>
+            </div>
+
+            <div class="also-panel">
+
+                <button id="konyvGomb">
+                    📖 KÉSZLETKÖNYV
+                </button>
+
+                <div id="allapot">
+                    Készítsd elő a kávézót!
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Készletkönyv -->
+
+        <section id="konyv" class="konyv" hidden>
+
+            <div class="konyv-fejlec">
+                <h2>📖 A KÁVÉZÓ KÉSZLETE</h2>
+                <button id="bezaras">✖</button>
+            </div>
+
+            <p id="konyvNap">1. napi kínálat</p>
+
+            <div id="termekLista"></div>
+
+        </section>
+
+        <!-- Napi eredmény -->
+
+        <section id="napVege" hidden>
+
+            <h2 id="napVegeCim">🎉 Sikeres nap!</h2>
+
+            <p id="napVegeSzoveg"></p>
+
+            <button id="kovetkezoNap">
+                KÖVETKEZŐ NAP ➜
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="java.js"></script>
+
+</body>
+</html>
